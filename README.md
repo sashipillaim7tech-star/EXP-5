@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |SASHI PILLAI M | **Reg. No.:** |26013027 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |30/11/2026 | **Batch / Section:** |26ODJ102 |
 
 ---
 
